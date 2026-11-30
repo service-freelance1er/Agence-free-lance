@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Konate Dusahel – Création de sites web en Côte d’Ivoire</title>
+<meta name="description" content="Sites web professionnels pour restaurants, hôtels, salons, quincailleries, agences et boutiques. Commande sur WhatsApp. Livraison dès 24h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#eef3ef;--ink:#12201a;--mute:#4d5f55;--green:#0f3d2e;--on-green:#fff;--orange:#e8791a;--price:#c25e00;--on-orange:#1a0e00;--line:#d5dfd8;--card:#fff;
+--h:'Bricolage Grotesque',Georgia,'Segoe UI',sans-serif;--b:'Source Sans 3','Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1612;--soft:#14221b;--ink:#eaf1ec;--mute:#a3b5aa;--green:#1c5a43;--price:#ff9a3c;--line:#27392f;--card:#14221b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1612;--soft:#14221b;--ink:#eaf1ec;--mute:#a3b5aa;--green:#1c5a43;--price:#ff9a3c;--line:#27392f;--card:#14221b;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--b)}
+h1,h2,h3{font-family:var(--h);line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:800 19px var(--h);text-decoration:none}
+.btn{display:inline-block;background:var(--orange);color:var(--on-orange);font:600 16px var(--b);padding:12px 20px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;text-align:center}
+.btn.sm{padding:8px 16px;font-size:15px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{padding:52px 0 56px}
+.hero h1{font-size:clamp(34px,6vw,58px);font-weight:800;letter-spacing:-.02em;max-width:14em}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:34em;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:56px 0}
+section.soft{background:var(--soft)}
+h2{font-size:clamp(26px,4.4vw,38px);font-weight:800;margin-bottom:10px}
+.sub{color:var(--mute);max-width:40em;margin:0 0 28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(235px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:120px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.card .in{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.price{font:800 28px var(--h);color:var(--price);margin-top:auto;padding-top:8px}
+.price small{display:block;font:600 15px var(--b);color:var(--mute)}
+.card .btn{margin-top:8px;font-size:15px;padding:10px 12px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-left:4px solid var(--orange);padding:4px 0 4px 16px}
+.steps li::before{content:counter(s) ". ";font:800 20px var(--h);color:var(--price)}
+.steps b{font:600 19px var(--h)}
+.steps p{margin:4px 0 0;color:var(--mute)}
+.demo{background:var(--green);color:var(--on-green);border-radius:16px;padding:20px;max-width:520px}
+.demo h3{font-size:20px}
+.demo small{opacity:.85;display:block;margin:2px 0 14px}
+.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.2)}
+.item b{display:block;font-weight:600}
+.item i{font-style:normal;opacity:.85;font-size:15px}
+.item .x{display:flex;align-items:center;gap:8px}
+.item button{border:0;background:#fff;color:var(--green);font:600 15px var(--b);border-radius:8px;padding:8px 12px;cursor:pointer}
+.item button.r{width:34px;padding:8px 0}
+.item em{font-style:normal;min-width:18px;text-align:center}
+.tot{display:flex;justify-content:space-between;font:600 18px var(--b);padding:14px 0 12px;border-top:1px solid rgba(255,255,255,.2)}
+.demo .btn{width:100%}
+.demo .btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+form{display:grid;gap:12px;max-width:520px}
+label{font-weight:600;display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.contact-list{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+.legal{display:none;padding:40px 0 60px}
+.legal .wrap{max-width:760px}
+.legal h2{margin-bottom:6px}
+.legal h3{font-size:20px;margin:26px 0 6px}
+.legal p,.legal li{color:var(--ink)}
+.legal ul{padding-left:20px}
+.legal .upd{color:var(--mute);font-size:15px}
+body.lg main{display:none}
+body.lg .legal.on{display:block}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Konate Dusahel</a>
+<a class="btn sm" href="https://wa.me/21655200763" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Votre site web, prêt en 24 à 72 heures.</h1>
+<p class="lead">Je crée des sites professionnels, modernes et rapides pour les commerces de Yamoussoukro et de toute la Côte d’Ivoire. Vos clients commandent et réservent en un clic sur WhatsApp.</p>
+<div class="cta">
+<a class="btn" href="#tarifs">Voir les prix</a>
+<a class="btn alt" href="#demo">Voir un exemple de menu</a>
+</div>
+</div></div>
+
+<section class="soft" id="tarifs"><div class="wrap">
+<h2>Nos sites et leurs prix</h2>
+<p class="sub">Prix fixes, sans surprise. Chaque site est adapté à votre activité.</p>
+<div class="grid" id="services"></div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+<h2>Exemple : menu de restaurant</h2>
+<p class="sub">Voici ce que vos clients verront sur un site restaurant. Essayez : ajoutez des plats, puis commandez.</p>
+<div class="demo">
+<h3>Menu de démonstration</h3>
+<small>Plats et prix donnés en exemple</small>
+<div id="menu"></div>
+<div class="tot"><span>Total</span><span id="total">0 FCFA</span></div>
+<a class="btn" id="order" href="#" aria-disabled="true" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+</div>
+</div></section>
+
+<section class="soft" id="comment"><div class="wrap">
+<h2>Comment ça se passe</h2>
+<p class="sub">100% en ligne, sans déplacement ni magasin.</p>
+<ol class="steps">
+<li><b>Vous m’écrivez</b><p>Sur WhatsApp, vous me décrivez votre activité.</p></li>
+<li><b>Je prépare votre site</b><p>Je réalise le site avec vos produits, vos prix et vos photos.</p></li>
+<li><b>Livraison rapide</b><p>Vous recevez votre site prêt à partager, en 24h, 48h ou 72h selon le site.</p></li>
+</ol></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Parlons de votre site</h2>
+<p class="sub">Remplissez ce formulaire : votre message s’ouvre dans WhatsApp, prêt à envoyer.</p>
+<form id="f">
+<label>Votre nom<input id="n" required autocomplete="name"></label>
+<label>Le site qui vous intéresse<select id="a"></select></label>
+<label>Votre besoin<textarea id="m" rows="3" placeholder="Ex. : menu avec commande WhatsApp"></textarea></label>
+<button class="btn" type="submit">Envoyer sur WhatsApp</button>
+</form>
+<ul class="contact-list">
+<li>WhatsApp : <a href="https://wa.me/21655200763" target="_blank" rel="noopener">+216 55 20 07 63</a></li>
+<li>E-mail : <a href="mailto:servicefreelance39@gmail.com">servicefreelance39@gmail.com</a></li>
+</ul>
+</div></section>
+</main>
+
+<article class="legal" id="cgv"><div class="wrap">
+<h2>Conditions générales de vente</h2>
+<p class="upd">Dernière mise à jour : 30 novembre 2026</p>
+<h3>1. Objet et vendeur</h3>
+<p>Les présentes conditions régissent les ventes de services de création de sites web, de logos et de cartes de visite proposés par Konate Dusahel, créateur web indépendant (« le Prestataire »), travaillant exclusivement en ligne. Toute commande implique l’acceptation de ces conditions par le client.</p>
+<h3>2. Services</h3>
+<p>Les services sont décrits sur le site avec leur prix et leur délai de livraison : sites restaurant, hôtel, pièces auto, salon de coiffure, quincaillerie, agence de voyage, agence immobilière, boutique en ligne, site vitrine simple, logo et carte de visite. Les photos, textes, prix et logos à publier sont fournis par le client.</p>
+<h3>3. Commande</h3>
+<p>La commande est passée par WhatsApp ou par e-mail. Elle est confirmée lorsque le Prestataire en accuse réception par écrit et que l’acompte prévu à l’article 5 est reçu. Le Prestataire peut refuser une commande contraire à la loi ou à la politique d’utilisation.</p>
+<h3>4. Prix</h3>
+<p>Les prix sont indiqués en francs CFA (FCFA) et en dinars tunisiens (DT), pour la prestation décrite. Toute demande supplémentaire (pages, fonctions, langues, textes ou visuels à créer) fait l’objet d’un devis accepté avant sa réalisation. Les frais d’hébergement et de nom de domaine ne sont pas inclus, sauf mention contraire écrite.</p>
+<h3>5. Paiement</h3>
+<p>Un acompte de 50 % est demandé à la commande et le solde à la livraison, avant la remise des fichiers ou la mise en ligne définitive. Le paiement s’effectue par les moyens convenus avec le client (virement, mobile money ou autre moyen accepté par le Prestataire). Sans paiement du solde, le Prestataire conserve les droits sur le travail livré.</p>
+<h3>6. Délais de livraison</h3>
+<p>Les délais indiqués (24h, 48h ou 72h selon le site) courent à partir de la réception de l’acompte et de tous les éléments nécessaires fournis par le client. Tout retard de transmission du client repousse le délai d’autant. En cas de force majeure ou de panne de service tiers, le Prestataire en informe le client dans les meilleurs délais.</p>
+<h3>7. Corrections et validation</h3>
+<p>Le client peut demander des corrections raisonnables sur le travail livré dans les 7 jours suivant la livraison. Au-delà, ou pour toute modification de fond, un nouveau devis peut être établi. Sans réponse du client sous 7 jours, le travail est réputé accepté.</p>
+<h3>8. Annulation et remboursement</h3>
+<p>Le service étant une création sur mesure, commencée dès la réception de l’acompte, celui-ci n’est pas remboursable une fois le travail commencé. Si le Prestataire ne peut pas livrer le service commandé, l’acompte est intégralement remboursé. Le client peut annuler avant le début du travail et obtenir le remboursement de son acompte.</p>
+<h3>9. Propriété intellectuelle</h3>
+<p>Après paiement intégral, le client devient propriétaire du site livré et de son contenu propre. Le Prestataire peut présenter la réalisation dans son portfolio, sauf refus écrit du client. Le client garantit détenir les droits sur les contenus qu’il fournit (textes, photos, logos, marques).</p>
+<h3>10. Responsabilité</h3>
+<p>Le Prestataire est tenu à une obligation de moyens. Il n’est pas responsable des contenus publiés par le client, des interruptions d’hébergeurs ou de réseaux tiers (dont WhatsApp), ni des pertes indirectes d’exploitation. Sa responsabilité est limitée au montant payé pour la prestation concernée.</p>
+<h3>11. Données personnelles</h3>
+<p>Les données du client sont traitées selon la politique de confidentialité disponible sur ce site.</p>
+<h3>12. Droit applicable et litiges</h3>
+<p>Ces conditions sont soumises au droit tunisien. En cas de litige, les parties cherchent d’abord une solution amiable par WhatsApp ou e-mail. À défaut, les tribunaux tunisiens compétents sont saisis.</p>
+<h3>13. Contact</h3>
+<p>WhatsApp : +216 55 20 07 63 – E-mail : servicefreelance39@gmail.com</p>
+<p><a href="#top">Retour au site</a></p>
+</div></article>
+
+<article class="legal" id="confidentialite"><div class="wrap">
+<h2>Politique de confidentialité</h2>
+<p class="upd">Dernière mise à jour : 30 novembre 2026</p>
+<h3>1. Responsable du traitement</h3>
+<p>Konate Dusahel, créateur de sites web, est responsable des données personnelles collectées via ce site. Contact : servicefreelance39@gmail.com.</p>
+<h3>2. Données collectées</h3>
+<ul><li>Les informations que vous saisissez dans le formulaire de contact : nom, type de site souhaité, description de votre besoin.</li><li>Les informations échangées par WhatsApp ou par e-mail : numéro de téléphone, adresse e-mail, contenus envoyés pour votre projet (textes, photos, logos).</li><li>Les données de facturation et de paiement nécessaires à la prestation.</li></ul>
+<p>Ce site ne crée pas de compte utilisateur et n’utilise pas de cookies publicitaires.</p>
+<h3>3. Finalités</h3>
+<ul><li>Répondre à vos demandes et établir des devis.</li><li>Réaliser, livrer et suivre votre commande.</li><li>Gérer la facturation et respecter les obligations légales.</li><li>Vous informer de l’avancement de votre projet.</li></ul>
+<h3>4. Base légale</h3>
+<p>Le traitement repose sur votre demande (exécution du service), sur votre consentement lorsque vous nous écrivez, et sur nos obligations légales.</p>
+<h3>5. Services tiers</h3>
+<p>Le formulaire ouvre WhatsApp : votre message est alors soumis aux conditions de WhatsApp. Les polices de caractères sont chargées depuis Google Fonts. Ces services peuvent traiter certaines données techniques (adresse IP, appareil) selon leurs propres politiques. Le Prestataire ne vend jamais vos données.</p>
+<h3>6. Conservation</h3>
+<p>Les échanges et fichiers de projet sont conservés pendant la durée de la relation commerciale, puis jusqu’à 3 ans pour le suivi et les éventuelles réclamations. Les documents de facturation sont conservés pendant la durée légale.</p>
+<h3>7. Sécurité</h3>
+<p>Le Prestataire prend des mesures raisonnables pour protéger vos données (accès protégé, échange par canaux chiffrés quand c’est possible). Aucun système n’étant infaillible, il vous informe en cas de violation affectant vos données.</p>
+<h3>8. Vos droits</h3>
+<p>Vous pouvez demander l’accès, la correction, la suppression de vos données, ou vous opposer à leur traitement, en écrivant à servicefreelance39@gmail.com ou sur WhatsApp. Une réponse vous est donnée dans un délai raisonnable.</p>
+<h3>9. Modifications</h3>
+<p>Cette politique peut évoluer. La date de mise à jour figure en haut de la page.</p>
+<p><a href="#top">Retour au site</a></p>
+</div></article>
+
+<article class="legal" id="utilisation"><div class="wrap">
+<h2>Politique d’utilisation</h2>
+<p class="upd">Dernière mise à jour : 30 novembre 2026</p>
+<h3>1. Acceptation</h3>
+<p>En utilisant ce site et les services de Konate Dusahel, vous acceptez la présente politique. Si vous ne l’acceptez pas, merci de ne pas utiliser le site.</p>
+<h3>2. Utilisation autorisée</h3>
+<p>Ce site est destiné à présenter les services de création web, à demander un devis et à passer commande. Vous vous engagez à fournir des informations exactes et à utiliser le site de bonne foi.</p>
+<h3>3. Utilisations interdites</h3>
+<ul><li>Fournir de fausses informations ou usurper l’identité d’une personne ou d’une entreprise.</li><li>Commander un site pour une activité illégale, frauduleuse, trompeuse ou contraire aux bonnes mœurs.</li><li>Publier des contenus haineux, violents, discriminatoires ou portant atteinte à des enfants.</li><li>Utiliser des contenus (photos, logos, textes, marques) dont vous ne détenez pas les droits.</li><li>Tenter de perturber, pirater ou surcharger ce site, ou d’y introduire du code malveillant.</li><li>Harceler ou menacer le Prestataire dans les échanges.</li></ul>
+<h3>4. Contenus du client</h3>
+<p>Vous restez responsable des contenus que vous fournissez et des informations affichées sur votre site (prix, horaires, disponibilités, promesses faites à vos clients). Le Prestataire peut refuser ou retirer tout contenu qui enfreint la loi ou cette politique.</p>
+<h3>5. Propriété intellectuelle du site</h3>
+<p>Les textes, la mise en page et le design de ce site appartiennent à Konate Dusahel. Toute copie ou réutilisation sans accord écrit est interdite. Les exemples du site (menu de démonstration) sont fournis à titre d’illustration.</p>
+<h3>6. Disponibilité</h3>
+<p>Le Prestataire s’efforce de garder ce site accessible, mais ne garantit pas une disponibilité continue. Le site peut être modifié ou suspendu à tout moment pour maintenance.</p>
+<h3>7. Limitation de responsabilité</h3>
+<p>Ce site est fourni tel quel. Le Prestataire n’est pas responsable des dommages indirects liés à son utilisation ni du contenu de sites externes (WhatsApp, Google Fonts) vers lesquels il renvoie.</p>
+<h3>8. Sanctions</h3>
+<p>En cas de non-respect de cette politique, le Prestataire peut refuser ou suspendre une commande, sans préjudice d’autres recours prévus par la loi et par les conditions générales de vente.</p>
+<h3>9. Contact</h3>
+<p>Pour toute question : servicefreelance39@gmail.com ou WhatsApp +216 55 20 07 63.</p>
+<p><a href="#top">Retour au site</a></p>
+</div></article>
+
+<footer><div class="wrap">
+<nav aria-label="Informations légales"><a href="#cgv">Conditions générales de vente</a><a href="#confidentialite">Politique de confidentialité</a><a href="#utilisation">Politique d’utilisation</a></nav>
+Konate Dusahel – Création de sites web pour Yamoussoukro et toute la Côte d’Ivoire. Travail 100% en ligne.
+</div></footer>
+
+<script>
+(function(){
+var WA='https://wa.me/21655200763';
+function sp(x){return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')}
+var S=[
+['Site Restaurant',75000,180,'48h','Menu, panier et commande WhatsApp.','🍽️','linear-gradient(135deg,#f6b26b,#c0392b)'],
+['Site Hôtel',95000,230,'48h','Chambres, tarifs et réservation.','🏨','linear-gradient(135deg,#6fa8dc,#1c4587)'],
+['Site Pièces Auto',85000,200,'48h','Catalogue de pièces et commande.','🚗','linear-gradient(135deg,#9aa5b1,#2c3e50)'],
+['Site Salon de Coiffure',65000,150,'48h','Prestations et rendez-vous en ligne.','💇','linear-gradient(135deg,#d5a6bd,#7d3c98)'],
+['Site Quincaillerie / Bricolage',85000,200,'48h','Catalogue d’outils et commande.','🔧','linear-gradient(135deg,#f1c232,#b45f06)'],
+['Site Agence de Voyage',95000,230,'48h','Offres, destinations et devis.','✈️','linear-gradient(135deg,#76d7ea,#0b7285)'],
+['Site Agence Immobilière',95000,230,'48h','Biens à vendre ou à louer.','🏠','linear-gradient(135deg,#93c47d,#38761d)'],
+['Site Boutique / E-commerce',120000,290,'72h','Boutique complète avec panier.','🛍️','linear-gradient(135deg,#f4a6a6,#a61e4d)'],
+['Site Vitrine Simple',45000,110,'24h','Présentez votre activité en ligne.','🌐','linear-gradient(135deg,#a4c2f4,#3d5afe)'],
+['Logo + Carte de visite',25000,60,'','Votre identité visuelle.','🎨','linear-gradient(135deg,#ffd966,#e8791a)']];
+var g=document.getElementById('services'),sel=document.getElementById('a');
+S.forEach(function(s){
+ var d=document.createElement('div');d.className='card';
+ var msg='Bonjour Konate, je voudrais commander : '+s[0]+' ('+sp(s[1])+' FCFA / '+s[2]+' DT).';
+ d.innerHTML='<div class="pic" style="background:'+s[6]+'" aria-hidden="true">'+s[5]+'</div><div class="in"><h3>'+s[0]+'</h3><p>'+s[4]+(s[3]?' Livraison '+s[3]+'.':'')+'</p><div class="price">'+sp(s[1])+' FCFA<small>'+s[2]+' DT</small></div><a class="btn" target="_blank" rel="noopener" href="'+WA+'?text='+encodeURIComponent(msg)+'">Commander ce site sur WhatsApp</a></div>';
+ g.appendChild(d);
+ var o=document.createElement('option');o.textContent=s[0];sel.appendChild(o);
+});
+var items=[{n:'Attiéké Poisson',p:6500},{n:'Alloco',p:2500},{n:'Jus Bissap',p:1500}];
+var q=items.map(function(){return 0});
+var menu=document.getElementById('menu'),tot=document.getElementById('total'),ord=document.getElementById('order');
+function render(){
+ menu.innerHTML='';
+ items.forEach(function(it,i){
+  var d=document.createElement('div');d.className='item';
+  d.innerHTML='<span><b>'+it.n+'</b><i>'+sp(it.p)+' FCFA</i></span><span class="x"><button type="button" class="r" aria-label="Retirer '+it.n+'">−</button><em>'+q[i]+'</em><button type="button">Ajouter au panier</button></span>';
+  var b=d.querySelectorAll('button');
+  b[0].onclick=function(){if(q[i]>0){q[i]--;render()}};
+  b[1].onclick=function(){q[i]++;render()};
+  menu.appendChild(d);
+ });
+ var t=0,l=[];
+ items.forEach(function(it,i){if(q[i]){t+=q[i]*it.p;l.push(q[i]+' x '+it.n)}});
+ tot.textContent=sp(t)+' FCFA';
+ if(t){ord.setAttribute('aria-disabled','false');ord.href=WA+'?text='+encodeURIComponent('Bonjour, je voudrais commander : '+l.join(', ')+'. Total : '+sp(t)+' FCFA')}
+ else{ord.setAttribute('aria-disabled','true');ord.href='#'}
+}
+render();
+ord.addEventListener('click',function(e){if(ord.getAttribute('aria-disabled')==='true')e.preventDefault()});
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();
+ var t='Bonjour Konate, je m’appelle '+document.getElementById('n').value+'. Le site qui m’intéresse : '+sel.value+'.'+(document.getElementById('m').value?' Mon besoin : '+document.getElementById('m').value:'');
+ window.open(WA+'?text='+encodeURIComponent(t),'_blank','noopener');
+});
+var L=['cgv','confidentialite','utilisation'];
+function route(){
+ var h=location.hash.slice(1);
+ L.forEach(function(id){document.getElementById(id).classList.toggle('on',id===h)});
+ var on=L.indexOf(h)>-1;
+ document.body.classList.toggle('lg',on);
+ if(on)window.scrollTo(0,0);
+ else if(h){var el=document.getElementById(h);if(el)el.scrollIntoView()}
+}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
